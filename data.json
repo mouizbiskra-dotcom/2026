@@ -1,0 +1,2505 @@
+{
+  "admin": [
+    {
+      "id": 1,
+      "email": "admin@mydoc.com",
+      "password": "admin123",
+      "name": "مدير النظام",
+      "role": "super_admin",
+      "createdAt": "2026-06-03T17:34:13.893Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 11,
+      "serialNumber": "MD-0011",
+      "name": "mouiz",
+      "email": "mouizbiskra@gmail.com",
+      "password": "00000000",
+      "specialization": "???? ???",
+      "phone": "",
+      "clinicInfo": "",
+      "city": "",
+      "workHours": "",
+      "description": "",
+      "image": "",
+      "rating": "3.7",
+      "ratingCount": 3,
+      "certificate": "",
+      "status": "approved",
+      "disableReason": "",
+      "isOnline": false,
+      "lastActive": "2026-06-18T16:20:41.880Z",
+      "createdAt": "2026-06-06T13:59:31.895Z",
+      "schedule": {
+        "startTime": "08:00",
+        "endTime": "12:00",
+        "duration": 10,
+        "gap": 10,
+        "targetDate": "2026-06-17",
+        "breakStart": "",
+        "breakEnd": ""
+      },
+      "availableSlots": [],
+      "emailVerified": true,
+      "consultationFee": "",
+      "lat": "34.847832",
+      "lng": "5.731344",
+      "clinic_id": null
+    },
+    {
+      "id": 12,
+      "serialNumber": "MD-0012",
+      "name": "عبد المعز",
+      "email": "mouizhouhou@gmail.com",
+      "password": "00000000",
+      "specialization": "سيارات",
+      "phone": "0562143320",
+      "clinicInfo": "حي 800",
+      "city": "بسكرة",
+      "workHours": "",
+      "description": "10سنوات خبرة",
+      "image": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "certificate": "1780763901441-00230.png",
+      "status": "approved",
+      "disableReason": "",
+      "isOnline": false,
+      "lastActive": null,
+      "createdAt": "2026-06-06T16:38:21.452Z",
+      "emailVerified": true,
+      "clinic_id": null
+    },
+    {
+      "id": 13,
+      "serialNumber": "MD-0013",
+      "name": "د. علي",
+      "email": "d999184017@t.com",
+      "password": "x",
+      "specialization": "عظام",
+      "phone": "07",
+      "clinicInfo": "ع",
+      "city": "وهران",
+      "workHours": "",
+      "description": "",
+      "image": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "certificate": "",
+      "status": "approved",
+      "disableReason": "",
+      "isOnline": false,
+      "lastActive": null,
+      "emailVerified": true,
+      "clinic_id": 3,
+      "createdAt": "2026-06-18T11:40:15.290Z"
+    },
+    {
+      "id": 14,
+      "serialNumber": "MD-0014",
+      "name": "كخعهث",
+      "email": "mouizmouiz@gmail.com",
+      "password": "00000000",
+      "specialization": "بصمنصة",
+      "phone": "صرنةموزس",
+      "clinicInfo": "المجد",
+      "city": "fsmv,",
+      "workHours": "",
+      "description": "",
+      "image": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "certificate": "",
+      "status": "approved",
+      "disableReason": "",
+      "isOnline": true,
+      "lastActive": "2026-06-18T16:29:55.535Z",
+      "emailVerified": true,
+      "clinic_id": 2,
+      "createdAt": "2026-06-18T11:40:48.482Z",
+      "availableSlots": []
+    },
+    {
+      "id": 15,
+      "serialNumber": "MD-0015",
+      "name": "د",
+      "email": "d530028661@t.com",
+      "password": "x",
+      "specialization": "ع",
+      "phone": "",
+      "clinicInfo": "ع",
+      "city": "ا",
+      "workHours": "",
+      "description": "",
+      "image": "",
+      "rating": 0,
+      "ratingCount": 0,
+      "certificate": "",
+      "status": "approved",
+      "disableReason": "",
+      "isOnline": false,
+      "lastActive": null,
+      "emailVerified": true,
+      "clinic_id": 4,
+      "createdAt": "2026-06-18T12:26:54.644Z",
+      "schedule": {
+        "startTime": "09:00",
+        "endTime": "10:00",
+        "duration": 30,
+        "gap": 0,
+        "targetDate": "2026-06-19",
+        "breakStart": "",
+        "breakEnd": ""
+      },
+      "availableSlots": [
+        {
+          "date": "2026-06-19",
+          "time": "09:30"
+        }
+      ]
+    }
+  ],
+  "patients": [
+    {
+      "id": 1,
+      "name": "كخعهص",
+      "email": "mouizl7al@gmail.com",
+      "password": "22222222",
+      "phone": "0562143320",
+      "status": "active",
+      "attendancePoints": 3,
+      "bookingBlockedUntil": null,
+      "createdAt": "2026-06-06T09:40:42.788Z",
+      "emailVerified": true
+    },
+    {
+      "id": 2,
+      "name": "moioe",
+      "email": "mouizlogin01@gmail.com",
+      "password": "11111111",
+      "phone": "0562143320",
+      "status": "active",
+      "attendancePoints": 1,
+      "bookingBlockedUntil": null,
+      "createdAt": "2026-06-06T14:23:42.933Z",
+      "emailVerified": true
+    },
+    {
+      "id": 3,
+      "name": "Test Patient",
+      "email": "testpatient@test.com",
+      "password": "123456",
+      "phone": "0555000111",
+      "status": "active",
+      "attendancePoints": 3,
+      "bookingBlockedUntil": null,
+      "createdAt": "2026-06-06T17:30:47.598Z",
+      "emailVerified": true
+    },
+    {
+      "id": 4,
+      "name": "عبد القادر",
+      "email": "houhoumouiz@gmail.com",
+      "password": "2222222",
+      "phone": "05666217780",
+      "status": "active",
+      "attendancePoints": 3,
+      "bookingBlockedUntil": null,
+      "createdAt": "2026-06-18T10:15:24.853Z",
+      "emailVerified": true
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patient_id": 1,
+      "doctor_id": 1,
+      "date": "2026-06-05",
+      "time": "10:30",
+      "notes": "فحص قلب شامل",
+      "status": "completed",
+      "createdAt": "2026-06-02T10:12:48.528Z",
+      "type": "in-person"
+    },
+    {
+      "id": 2,
+      "patient_id": 1,
+      "doctor_id": 2,
+      "date": "2026-06-08",
+      "time": "14:00",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2026-06-02T10:12:48.528Z",
+      "type": "in-person"
+    },
+    {
+      "id": 6,
+      "patient_id": 0,
+      "patient_name_custom": "حلسلحس",
+      "patient_phone_custom": "",
+      "doctor_id": 2,
+      "date": "2026-06-03",
+      "time": "09:00",
+      "notes": "lhgsss",
+      "status": "completed",
+      "isManual": true,
+      "createdAt": "2026-06-03T08:06:13.375Z",
+      "attendanceMarkedAt": "2026-06-04T18:22:00.081Z",
+      "type": "in-person"
+    },
+    {
+      "id": 7,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-03",
+      "time": "11:00",
+      "notes": "",
+      "status": "cancelled",
+      "createdAt": "2026-06-03T08:11:12.943Z",
+      "type": "in-person"
+    },
+    {
+      "id": 8,
+      "patient_id": 0,
+      "patient_name_custom": "nlkslb,s",
+      "patient_phone_custom": "bdsfb",
+      "doctor_id": 2,
+      "date": "2026-06-03",
+      "time": "10:00",
+      "notes": "051200141520",
+      "status": "completed",
+      "isManual": true,
+      "createdAt": "2026-06-03T14:50:09.424Z",
+      "attendanceMarkedAt": "2026-06-04T18:22:03.503Z",
+      "type": "in-person"
+    },
+    {
+      "id": 9,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "12:40",
+      "notes": "",
+      "status": "cancelled",
+      "createdAt": "2026-06-04T08:39:24.505Z",
+      "type": "in-person"
+    },
+    {
+      "id": 10,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "12:00",
+      "notes": "",
+      "status": "cancelled",
+      "createdAt": "2026-06-04T08:39:30.315Z",
+      "type": "in-person"
+    },
+    {
+      "id": 11,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "12:30",
+      "notes": "",
+      "status": "cancelled",
+      "createdAt": "2026-06-04T08:39:37.363Z",
+      "type": "in-person"
+    },
+    {
+      "id": 14,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "12:40",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2026-06-04T12:22:15.939Z",
+      "attendanceMarkedAt": "2026-06-04T18:22:18.726Z",
+      "type": "in-person"
+    },
+    {
+      "id": 15,
+      "patient_id": 5,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "12:00",
+      "notes": " phg, ùhvw, \n",
+      "status": "completed",
+      "createdAt": "2026-06-04T12:32:09.208Z",
+      "attendanceMarkedAt": "2026-06-04T18:22:06.998Z",
+      "type": "in-person"
+    },
+    {
+      "id": 16,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "12:30",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2026-06-04T17:38:17.464Z",
+      "attendanceMarkedAt": "2026-06-04T18:22:15.027Z",
+      "type": "in-person"
+    },
+    {
+      "id": 17,
+      "patient_id": 6,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "8:00",
+      "notes": "hjnkgu",
+      "status": "cancelled",
+      "createdAt": "2026-06-04T17:56:40.946Z",
+      "type": "in-person"
+    },
+    {
+      "id": 19,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "8:00",
+      "notes": "عندي مريض لا يستطيع صعود الدرج",
+      "status": "completed",
+      "createdAt": "2026-06-04T18:24:14.022Z",
+      "type": "in-person",
+      "attendanceMarkedAt": "2026-06-08T14:28:20.286Z"
+    },
+    {
+      "id": 20,
+      "patient_id": 0,
+      "patient_name_custom": "طاير راسو",
+      "patient_phone_custom": "",
+      "doctor_id": 2,
+      "date": "2026-06-04",
+      "time": "10:40",
+      "notes": "",
+      "status": "completed",
+      "isManual": true,
+      "createdAt": "2026-06-04T18:29:38.410Z",
+      "attendanceMarkedAt": "2026-06-08T13:51:44.391Z",
+      "type": "in-person"
+    },
+    {
+      "id": 21,
+      "patient_id": 0,
+      "patient_name_custom": "عمار",
+      "patient_phone_custom": "0562143320",
+      "doctor_id": 2,
+      "date": "2026-06-05",
+      "time": "08:00",
+      "notes": "",
+      "status": "completed",
+      "isManual": true,
+      "createdAt": "2026-06-05T07:55:36.326Z",
+      "attendanceMarkedAt": "2026-06-05T07:55:45.168Z",
+      "type": "in-person"
+    },
+    {
+      "id": 22,
+      "patient_id": 0,
+      "patient_name_custom": "عمار",
+      "patient_phone_custom": "0562143320",
+      "doctor_id": 2,
+      "date": "2026-06-05",
+      "time": "08:00",
+      "notes": "",
+      "status": "completed",
+      "isManual": true,
+      "createdAt": "2026-06-05T07:55:36.340Z",
+      "attendanceMarkedAt": "2026-06-05T07:55:55.207Z",
+      "type": "in-person"
+    },
+    {
+      "id": 23,
+      "patient_id": 2,
+      "doctor_id": 2,
+      "date": "2026-06-07",
+      "time": "08:00",
+      "notes": "",
+      "status": "cancelled",
+      "createdAt": "2026-06-05T08:10:53.039Z",
+      "type": "in-person"
+    },
+    {
+      "id": 18,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-06-07",
+      "time": "08:00",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2026-06-06T14:25:04.896Z",
+      "attendanceMarkedAt": "2026-06-08T08:57:48.752Z"
+    },
+    {
+      "id": 24,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-06-08",
+      "time": "08:00",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2026-06-06T16:06:02.444Z",
+      "attendanceMarkedAt": "2026-06-16T09:44:29.815Z"
+    },
+    {
+      "id": 25,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-07-07",
+      "time": "10:30",
+      "notes": "",
+      "status": "confirmed",
+      "createdAt": "2026-06-08T13:31:00.808Z"
+    },
+    {
+      "id": 26,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-07-07",
+      "time": "08:00",
+      "notes": "",
+      "status": "cancelled",
+      "createdAt": "2026-06-09T07:49:48.709Z"
+    },
+    {
+      "id": 27,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-10-07",
+      "time": "11:50",
+      "notes": "lsju^g",
+      "status": "confirmed",
+      "createdAt": "2026-06-16T11:28:25.341Z"
+    },
+    {
+      "id": 28,
+      "patient_id": 0,
+      "patient_name_custom": "سلامة امين",
+      "patient_phone_custom": "056214320",
+      "doctor_id": 11,
+      "date": "2026-10-07",
+      "time": "08:50",
+      "notes": "",
+      "status": "confirmed",
+      "isManual": true,
+      "createdAt": "2026-06-16T18:16:58.648Z"
+    },
+    {
+      "id": 29,
+      "patient_id": 0,
+      "patient_name_custom": "كخعصه",
+      "patient_phone_custom": "",
+      "doctor_id": 11,
+      "date": "2026-10-07",
+      "time": "11:40",
+      "notes": "",
+      "status": "confirmed",
+      "isManual": true,
+      "createdAt": "2026-06-16T18:22:50.076Z"
+    },
+    {
+      "id": 30,
+      "patient_id": 0,
+      "patient_name_custom": "سلامة امين",
+      "patient_phone_custom": "0562143320",
+      "doctor_id": 11,
+      "date": "2026-10-07",
+      "time": "09:20",
+      "notes": "",
+      "status": "confirmed",
+      "isManual": true,
+      "createdAt": "2026-06-16T18:38:33.985Z"
+    },
+    {
+      "id": 31,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-10-07",
+      "time": "11:30",
+      "notes": "",
+      "status": "confirmed",
+      "createdAt": "2026-06-16T18:52:12.099Z"
+    },
+    {
+      "id": 32,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-10-07",
+      "time": "09:10",
+      "notes": "",
+      "status": "confirmed",
+      "createdAt": "2026-06-16T18:54:36.763Z"
+    },
+    {
+      "id": 33,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-07-16",
+      "time": "08:20",
+      "notes": "",
+      "status": "confirmed",
+      "createdAt": "2026-06-16T20:20:11.372Z"
+    },
+    {
+      "id": 34,
+      "patient_id": 2,
+      "doctor_id": 11,
+      "date": "2026-06-17",
+      "time": "11:00",
+      "notes": "",
+      "status": "completed",
+      "createdAt": "2026-06-17T09:53:51.014Z",
+      "attendanceMarkedAt": "2026-06-17T10:02:05.837Z"
+    },
+    {
+      "id": 35,
+      "patient_id": 0,
+      "patient_name_custom": "مريض زائر",
+      "patient_phone_custom": "0555",
+      "doctor_id": 15,
+      "date": "2026-06-19",
+      "time": "09:00",
+      "notes": "",
+      "status": "confirmed",
+      "isManual": true,
+      "createdAt": "2026-06-18T12:26:54.853Z"
+    }
+  ],
+  "counters": {
+    "admin": 1,
+    "doctors": 15,
+    "patients": 4,
+    "appointments": 35,
+    "messages": 3,
+    "notifications": 17,
+    "complaints": 0,
+    "activityLog": 54,
+    "doctorChats": 14,
+    "clinics": 4
+  },
+  "messages": [
+    {
+      "id": 1,
+      "userId": null,
+      "userType": "doctor",
+      "text": "",
+      "fromAdmin": true,
+      "adminName": "مدير النظام",
+      "createdAt": "2026-06-05T10:16:50.304Z",
+      "read": false
+    },
+    {
+      "id": 2,
+      "userId": null,
+      "userType": "doctor",
+      "text": "dv^nlvhû, pshfml 4",
+      "fromAdmin": true,
+      "adminName": "مدير النظام",
+      "createdAt": "2026-06-06T17:16:49.719Z",
+      "read": false
+    },
+    {
+      "id": 3,
+      "userId": "11",
+      "userType": "doctor",
+      "text": "????? ?????? ?? ??????? ???????",
+      "fromAdmin": true,
+      "adminName": "مدير النظام",
+      "createdAt": "2026-06-06T17:22:30.483Z",
+      "read": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "recipientRole": "patient",
+      "recipientId": 1,
+      "title": "????? ??????",
+      "message": "??? ????? ?????? ?? ???????",
+      "type": "admin",
+      "read": true,
+      "createdAt": "2026-06-06T16:55:07.693Z"
+    },
+    {
+      "id": 2,
+      "recipientRole": "patient",
+      "recipientId": 2,
+      "title": "????? ??????",
+      "message": "??? ????? ?????? ?? ???????",
+      "type": "admin",
+      "read": true,
+      "createdAt": "2026-06-06T16:55:07.712Z"
+    },
+    {
+      "id": 3,
+      "recipientRole": "patient",
+      "recipientId": 1,
+      "title": "Test Notification",
+      "message": "This is a test",
+      "type": "admin",
+      "read": true,
+      "createdAt": "2026-06-06T16:56:43.335Z"
+    },
+    {
+      "id": 4,
+      "recipientRole": "patient",
+      "recipientId": 2,
+      "title": "Test Notification",
+      "message": "This is a test",
+      "type": "admin",
+      "read": true,
+      "createdAt": "2026-06-06T16:56:43.340Z"
+    },
+    {
+      "id": 5,
+      "recipientRole": "doctor",
+      "recipientId": 12,
+      "title": "تم قبول حسابك",
+      "message": "مرحباً عبد المعز، تمت الموافقة على حسابك كطبيب في MYDOC. يمكنك الآن تسجيل الدخول وإدارة مواعيدك.",
+      "type": "account",
+      "read": false,
+      "createdAt": "2026-06-06T17:16:02.796Z"
+    },
+    {
+      "id": 6,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-07-07 الساعة 10:30",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-08T13:31:00.809Z"
+    },
+    {
+      "id": 7,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-07-07 الساعة 08:00",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-09T07:49:48.710Z"
+    },
+    {
+      "id": 8,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-10-07 الساعة 11:50",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-16T11:28:25.342Z"
+    },
+    {
+      "id": 9,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-10-07 الساعة 11:30",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-16T18:52:12.099Z"
+    },
+    {
+      "id": 10,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-10-07 الساعة 09:10",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-16T18:54:36.763Z"
+    },
+    {
+      "id": 11,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-07-16 الساعة 08:20",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-16T20:20:11.373Z"
+    },
+    {
+      "id": 12,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "حجز موعد جديد",
+      "message": "تم حجز موعد جديد من قبل المريض moioe في 2026-06-17 الساعة 11:00",
+      "type": "booking",
+      "read": true,
+      "createdAt": "2026-06-17T09:53:51.014Z"
+    },
+    {
+      "id": 13,
+      "recipientRole": "patient",
+      "recipientId": 2,
+      "title": "إلغاء موعد",
+      "message": "تم إلغاء موعدك مع mouiz في 2026-07-07 الساعة 08:00",
+      "type": "cancellation",
+      "read": false,
+      "createdAt": "2026-06-17T10:02:12.080Z"
+    },
+    {
+      "id": 14,
+      "recipientRole": "doctor",
+      "recipientId": 11,
+      "title": "إلغاء موعد",
+      "message": "تم إلغاء موعد المريض moioe في 2026-07-07 الساعة 08:00",
+      "type": "cancellation",
+      "read": true,
+      "createdAt": "2026-06-17T10:02:12.087Z"
+    },
+    {
+      "id": 15,
+      "recipientRole": "doctor",
+      "recipientId": 14,
+      "title": "تم قبول حسابك",
+      "message": "مرحباً كخعهث، تمت الموافقة على حسابك كطبيب في MYDOC. يمكنك الآن تسجيل الدخول وإدارة مواعيدك.",
+      "type": "account",
+      "read": true,
+      "createdAt": "2026-06-18T16:28:49.302Z"
+    },
+    {
+      "id": 16,
+      "recipientRole": "doctor",
+      "recipientId": 13,
+      "title": "تم قبول حسابك",
+      "message": "مرحباً د. علي، تمت الموافقة على حسابك كطبيب في MYDOC. يمكنك الآن تسجيل الدخول وإدارة مواعيدك.",
+      "type": "account",
+      "read": false,
+      "createdAt": "2026-06-18T16:28:51.488Z"
+    },
+    {
+      "id": 17,
+      "recipientRole": "doctor",
+      "recipientId": 15,
+      "title": "تم قبول حسابك",
+      "message": "مرحباً د، تمت الموافقة على حسابك كطبيب في MYDOC. يمكنك الآن تسجيل الدخول وإدارة مواعيدك.",
+      "type": "account",
+      "read": false,
+      "createdAt": "2026-06-18T16:41:12.238Z"
+    }
+  ],
+  "activityLog": [
+    {
+      "id": 1,
+      "action": "تغيير حالة الطبيب ?. ???? إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-02T16:38:33.002Z"
+    },
+    {
+      "id": 2,
+      "action": "تغيير حالة الطبيب :خعهص إلى disabled",
+      "admin": "مدير النظام",
+      "details": "عدم الدفع",
+      "ip": "",
+      "createdAt": "2026-06-04T08:18:28.220Z"
+    },
+    {
+      "id": 3,
+      "action": "تغيير حالة الطبيب mouiz إلى disabled",
+      "admin": "مدير النظام",
+      "details": "عدم الدفع",
+      "ip": "",
+      "createdAt": "2026-06-04T08:18:43.642Z"
+    },
+    {
+      "id": 4,
+      "action": "تغيير حالة الطبيب :خعهص إلى approved",
+      "admin": "مدير النظام",
+      "details": "عدم الدفع",
+      "ip": "",
+      "createdAt": "2026-06-04T08:21:17.047Z"
+    },
+    {
+      "id": 5,
+      "action": "تغيير حالة الطبيب mouiz إلى approved",
+      "admin": "مدير النظام",
+      "details": "عدم الدفع",
+      "ip": "",
+      "createdAt": "2026-06-04T08:21:18.682Z"
+    },
+    {
+      "id": 6,
+      "action": "تحديث الملف الشخصي للطبيب :خعهص",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T08:56:28.294Z"
+    },
+    {
+      "id": 7,
+      "action": "تحديث الملف الشخصي للطبيب :خعهص",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T08:56:41.364Z"
+    },
+    {
+      "id": 8,
+      "action": "تحديث الملف الشخصي للطبيب :خعهص",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T09:10:49.878Z"
+    },
+    {
+      "id": 9,
+      "action": "تحديث الملف الشخصي للطبيب الدكتور احمد قاسم",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T09:30:33.241Z"
+    },
+    {
+      "id": 10,
+      "action": "تحديث الملف الشخصي للطبيب الدكتور احمد قاسم",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T10:58:58.677Z"
+    },
+    {
+      "id": 11,
+      "action": "تحديث الملف الشخصي للطبيب mouiz",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T11:01:26.995Z"
+    },
+    {
+      "id": 12,
+      "action": "تحديث الملف الشخصي للطبيب الدكتور احمد قاسم",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T11:07:40.379Z"
+    },
+    {
+      "id": 13,
+      "action": "حذف الطبيب محمد الحربي",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T12:28:10.274Z"
+    },
+    {
+      "id": 14,
+      "action": "حذف الطبيب طبيب تجريبي",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T12:28:14.717Z"
+    },
+    {
+      "id": 15,
+      "action": "تحديث الملف الشخصي للطبيب الدكتور احمد قاسم",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-04T18:32:03.389Z"
+    },
+    {
+      "id": 16,
+      "action": "????? ????? ?????? ?????? ",
+      "admin": "??????",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T07:27:16.110Z"
+    },
+    {
+      "id": 17,
+      "action": "????? ????? ?????? ?????? ",
+      "admin": "??????",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T07:27:16.195Z"
+    },
+    {
+      "id": 18,
+      "action": "تحديث المحتوى: privacy",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T08:54:54.986Z"
+    },
+    {
+      "id": 19,
+      "action": "حذف الطبيب mouiz",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:05.475Z"
+    },
+    {
+      "id": 20,
+      "action": "حذف الطبيب ",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:07.415Z"
+    },
+    {
+      "id": 21,
+      "action": "حذف المريض mouiz",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:12.490Z"
+    },
+    {
+      "id": 22,
+      "action": "حذف المريض mouiz",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:14.572Z"
+    },
+    {
+      "id": 23,
+      "action": "حذف المريض ????",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:15.937Z"
+    },
+    {
+      "id": 24,
+      "action": "حذف المريض كخعهص",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:18.263Z"
+    },
+    {
+      "id": 25,
+      "action": "حذف المريض عادل",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:19.856Z"
+    },
+    {
+      "id": 26,
+      "action": "حذف المريض سلامة محمد امين",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:31.811Z"
+    },
+    {
+      "id": 27,
+      "action": "حذف المريض سلامة محمد امين",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:34.022Z"
+    },
+    {
+      "id": 28,
+      "action": "حذف المريض testuser",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:36.501Z"
+    },
+    {
+      "id": 29,
+      "action": "رسالة إلى doctor #null",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:16:50.307Z"
+    },
+    {
+      "id": 30,
+      "action": "نسخ احتياطي",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-05T10:17:36.055Z"
+    },
+    {
+      "id": 31,
+      "action": "حذف الطبيب mouizbiskra",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T08:16:25.943Z"
+    },
+    {
+      "id": 32,
+      "action": "تغيير حالة الطبيب Test Doctor إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T09:24:11.640Z"
+    },
+    {
+      "id": 33,
+      "action": "تغيير حالة الطبيب كخعهص إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T09:24:49.166Z"
+    },
+    {
+      "id": 34,
+      "action": "تغيير حالة الطبيب mouizbi إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T09:24:51.933Z"
+    },
+    {
+      "id": 35,
+      "action": "تغيير حالة الطبيب Test Doctor إلى disabled",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:33:44.419Z"
+    },
+    {
+      "id": 36,
+      "action": "تغيير حالة الطبيب عادل إلى disabled",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:33:46.196Z"
+    },
+    {
+      "id": 37,
+      "action": "تغيير حالة الطبيب عادل إلى disabled",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:33:47.494Z"
+    },
+    {
+      "id": 38,
+      "action": "حذف الطبيب عادل",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:33:51.774Z"
+    },
+    {
+      "id": 39,
+      "action": "حذف الطبيب Test Doctor",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:33:53.092Z"
+    },
+    {
+      "id": 40,
+      "action": "حذف الطبيب houhou",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:34:08.043Z"
+    },
+    {
+      "id": 41,
+      "action": "حذف الطبيب كخعهص",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:34:10.407Z"
+    },
+    {
+      "id": 42,
+      "action": "حذف الطبيب mouizbi",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:34:11.757Z"
+    },
+    {
+      "id": 43,
+      "action": "حذف الطبيب mouiz",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T13:59:31.547Z"
+    },
+    {
+      "id": 44,
+      "action": "تغيير حالة الطبيب mouiz إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T14:03:37.564Z"
+    },
+    {
+      "id": 45,
+      "action": "تحديث الملف الشخصي للطبيب mouiz",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T14:18:23.080Z"
+    },
+    {
+      "id": 46,
+      "action": "تحديث الملف الشخصي للطبيب mouiz",
+      "admin": "الطبيب",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T14:19:57.889Z"
+    },
+    {
+      "id": 47,
+      "action": "إرسال إشعار",
+      "admin": "مدير النظام",
+      "details": "إلى patients: ????? ??????",
+      "ip": "",
+      "createdAt": "2026-06-06T16:55:07.718Z"
+    },
+    {
+      "id": 48,
+      "action": "إرسال إشعار",
+      "admin": "مدير النظام",
+      "details": "إلى patients: Test Notification",
+      "ip": "",
+      "createdAt": "2026-06-06T16:56:43.345Z"
+    },
+    {
+      "id": 49,
+      "action": "تغيير حالة الطبيب عبد المعز إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-06T17:16:02.810Z"
+    },
+    {
+      "id": 50,
+      "action": "رسالة إلى doctor #null",
+      "admin": "مدير النظام",
+      "details": "dv^nlvhû, pshfml 4",
+      "ip": "",
+      "createdAt": "2026-06-06T17:16:49.723Z"
+    },
+    {
+      "id": 51,
+      "action": "رسالة إلى doctor #11",
+      "admin": "مدير النظام",
+      "details": "????? ?????? ?? ??????? ???????",
+      "ip": "",
+      "createdAt": "2026-06-06T17:22:30.486Z"
+    },
+    {
+      "id": 52,
+      "action": "تغيير حالة الطبيب كخعهث إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-18T16:28:49.402Z"
+    },
+    {
+      "id": 53,
+      "action": "تغيير حالة الطبيب د. علي إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-18T16:28:51.506Z"
+    },
+    {
+      "id": 54,
+      "action": "تغيير حالة الطبيب د إلى approved",
+      "admin": "مدير النظام",
+      "details": "",
+      "ip": "",
+      "createdAt": "2026-06-18T16:41:12.301Z"
+    }
+  ],
+  "complaints": [],
+  "loginAttempts": [
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:02:51.261Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:02:57.824Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:02:58.388Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:03:04.825Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:03:05.535Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:03:05.733Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmil.com",
+      "time": "2026-06-03T17:03:05.948Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-03T17:03:17.538Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-03T17:06:40.123Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-03T17:30:13.740Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-03T17:31:52.847Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T08:08:12.980Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-04T08:10:25.255Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-04T08:17:52.615Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T08:20:16.904Z",
+      "success": false
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-04T08:21:02.813Z",
+      "success": false
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-04T08:21:11.163Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T08:21:49.092Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T08:31:44.544Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.xom",
+      "time": "2026-06-04T08:38:38.295Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T08:38:49.098Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogi,n@gmail.com",
+      "time": "2026-06-04T08:53:17.589Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:28.171Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:41.631Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:42.179Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:42.367Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:42.563Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:42.731Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:43.029Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:43.522Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-04T08:53:55.681Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T08:54:23.234Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T09:04:30.307Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T09:09:39.380Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T09:11:32.218Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T09:22:23.469Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T09:23:32.872Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T10:40:32.006Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmailcom",
+      "time": "2026-06-04T10:43:44.536Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T10:43:55.607Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T10:44:22.462Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T10:56:47.015Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T10:58:06.838Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T11:04:55.275Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T11:06:06.090Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T11:08:12.446Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T11:30:51.065Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-04T11:31:07.760Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T11:31:13.905Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T11:31:24.818Z",
+      "success": false
+    },
+    {
+      "email": "meryem@test.com",
+      "time": "2026-06-04T11:31:35.131Z",
+      "success": true
+    },
+    {
+      "email": "meryem@test.com",
+      "time": "2026-06-04T11:33:31.515Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T12:22:00.584Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T12:24:26.087Z",
+      "success": true
+    },
+    {
+      "email": "meryem@test.com",
+      "time": "2026-06-04T12:25:00.518Z",
+      "success": true
+    },
+    {
+      "email": "meryem@test.com",
+      "time": "2026-06-04T12:25:19.773Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T12:26:46.219Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-04T12:27:59.171Z",
+      "success": true
+    },
+    {
+      "email": "Mouiz46@gamil.com",
+      "time": "2026-06-04T12:31:32.234Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T17:36:05.627Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T17:37:46.359Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T17:44:55.863Z",
+      "success": true
+    },
+    {
+      "email": "houhoumouiz@gmail.com",
+      "time": "2026-06-04T17:47:53.324Z",
+      "success": true
+    },
+    {
+      "email": "mouizhouhou@gmail.com",
+      "time": "2026-06-04T17:53:05.191Z",
+      "success": false
+    },
+    {
+      "email": "mouizhouhou@gmail.com",
+      "time": "2026-06-04T17:53:05.768Z",
+      "success": false
+    },
+    {
+      "email": "mouizhouhou@gmail.com",
+      "time": "2026-06-04T17:53:05.972Z",
+      "success": false
+    },
+    {
+      "email": "houhoumouiz@gmail.com",
+      "time": "2026-06-04T17:53:16.595Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T17:54:33.205Z",
+      "success": true
+    },
+    {
+      "email": "houhoumouiz@gmail.com",
+      "time": "2026-06-04T17:55:47.929Z",
+      "success": false
+    },
+    {
+      "email": "houhoumouiz@gmail.com",
+      "time": "2026-06-04T17:56:02.050Z",
+      "success": true
+    },
+    {
+      "email": "meryem@test.com",
+      "time": "2026-06-04T18:08:03.300Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T18:14:14.605Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T18:21:16.997Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T18:23:13.700Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T18:24:53.629Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T18:30:39.376Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-04T18:31:37.842Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-04T18:32:42.795Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-05T07:26:15.412Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-05T07:27:55.597Z",
+      "success": true
+    },
+    {
+      "email": "mouizlbiskra@gmail.com",
+      "time": "2026-06-05T07:29:03.237Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-05T07:29:09.688Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-05T08:10:23.093Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-05T08:11:20.727Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-05T08:36:40.954Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-05T08:54:46.254Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-05T10:15:53.327Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T08:15:48.651Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T08:21:48.564Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T08:21:48.602Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T08:56:28.840Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T08:56:36.749Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T09:23:27.935Z",
+      "success": false
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T09:23:41.707Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T09:25:26.543Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T09:25:28.382Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T09:25:28.794Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T09:25:28.957Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T09:25:38.870Z",
+      "success": true
+    },
+    {
+      "email": "mouizl7al@gmail.com",
+      "time": "2026-06-06T09:41:04.973Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T09:42:23.477Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T09:42:30.156Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T09:49:22.692Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T13:32:38.778Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T13:36:46.731Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T13:45:27.852Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T13:47:14.837Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T13:59:31.392Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.om",
+      "time": "2026-06-06T14:03:19.956Z",
+      "success": false
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T14:03:27.753Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T14:03:54.918Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T14:24:52.580Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T14:27:26.649Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T14:28:32.396Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T14:43:15.840Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T16:05:56.705Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T16:32:03.491Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T16:33:24.983Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-06T16:36:08.488Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-06T16:36:10.287Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-06T16:36:10.547Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-06T16:36:10.748Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T16:36:16.787Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T17:15:37.894Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:17:19.078Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:17:25.357Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T17:29:58.273Z",
+      "success": true
+    },
+    {
+      "email": "patient@test.com",
+      "time": "2026-06-06T17:30:39.164Z",
+      "success": false
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T17:31:30.783Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T17:41:36.388Z",
+      "success": true
+    },
+    {
+      "email": "testpatient@test.com",
+      "time": "2026-06-06T17:42:30.799Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-06T17:47:24.052Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:48:13.819Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:48:30.221Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:55:34.355Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:14.654Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:16.555Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:16.707Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:17.208Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:17.492Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:17.716Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:17.956Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:56:29.800Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:57:41.928Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:57:42.706Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T17:57:47.413Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-06T17:58:34.217Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin@gmail.com",
+      "time": "2026-06-06T17:58:40.507Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T17:58:47.397Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-06T17:58:52.258Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-06T18:08:56.825Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-08T09:57:29.067Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-08T13:27:27.948Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-08T13:29:46.594Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-08T13:30:18.359Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-08T13:31:34.413Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-08T14:49:13.510Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-09T07:49:48.645Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-09T07:49:48.691Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-09T11:41:45.193Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-11T13:23:49.629Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-11T13:36:32.832Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T09:44:22.974Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T10:26:54.305Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T10:26:59.822Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-16T11:21:42.491Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T11:26:13.661Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gamail.com",
+      "time": "2026-06-16T11:27:22.783Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T11:27:39.667Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-16T11:37:42.953Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T13:25:55.887Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T17:28:29.046Z",
+      "success": false
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T17:28:40.088Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T17:50:18.376Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T18:07:20.846Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T18:10:40.241Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T18:43:33.848Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T18:51:19.896Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T18:53:43.021Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T18:54:20.794Z",
+      "success": false
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T18:54:29.860Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T18:55:55.564Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T20:15:25.585Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T20:15:38.576Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T20:16:20.615Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T20:17:07.792Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T20:18:15.239Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T20:19:10.783Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-16T20:19:51.739Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-16T20:20:39.062Z",
+      "success": true
+    },
+    {
+      "email": "mouizlogin01@gmail.com",
+      "time": "2026-06-17T09:53:20.525Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-17T09:54:29.307Z",
+      "success": true
+    },
+    {
+      "email": "mouizbiskra@gmail.com",
+      "time": "2026-06-18T16:20:41.878Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-18T16:28:24.605Z",
+      "success": true
+    },
+    {
+      "email": "mouizmouiz@gmail.com",
+      "time": "2026-06-18T16:29:33.396Z",
+      "success": false
+    },
+    {
+      "email": "mouizmouiz@gmail.com",
+      "time": "2026-06-18T16:29:38.872Z",
+      "success": false
+    },
+    {
+      "email": "mouizmouiz@gmail.com",
+      "time": "2026-06-18T16:29:50.639Z",
+      "success": false
+    },
+    {
+      "email": "mouizmouiz@gmail.com",
+      "time": "2026-06-18T16:29:55.535Z",
+      "success": true
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-18T16:30:34.952Z",
+      "success": false
+    },
+    {
+      "email": "admin@mydoc.com",
+      "time": "2026-06-18T16:30:42.641Z",
+      "success": true
+    }
+  ],
+  "staticContent": {
+    "contact": {
+      "email": "mydoc-con@gmail.com",
+      "phone": "+213-5-62-14-33-20",
+      "hours": "من 08:00 إلى 18:00"
+    },
+    "faq": [
+      {
+        "q": "كيف أحجز موعداً؟",
+        "a": "اختر الطبيب ثم اختر التاريخ والوقت المناسب واضغط \"تأكيد الحجز\"."
+      },
+      {
+        "q": "كيف ألغي موعداً؟",
+        "a": "من صفحة مواعيدي اضغط على الموعد ثم \"إلغاء\"."
+      },
+      {
+        "q": "هل يمكن تغيير الموعد؟",
+        "a": "نعم، حسب توفر المواعيد لدى الطبيب."
+      }
+    ],
+    "privacy": "test privacy",
+    "terms": "باستخدام تطبيق MYDOC فإنك توافق على استخدام التطبيق لأغراض حجز المواعيد الطبية فقط، وتتحمل مسؤولية صحة المعلومات التي تقوم بإدخالها."
+  },
+  "doctorChats": [
+    {
+      "id": 1,
+      "doctor_id": 2,
+      "patient_id": 1,
+      "sender": "doctor",
+      "text": "mouiz",
+      "read": true,
+      "createdAt": "2026-06-03T13:57:43.819Z"
+    },
+    {
+      "id": 2,
+      "doctor_id": 2,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "moui",
+      "read": true,
+      "createdAt": "2026-06-03T14:59:23.848Z"
+    },
+    {
+      "id": 3,
+      "doctor_id": 2,
+      "patient_id": 2,
+      "sender": "patient",
+      "text": "hgkelsvm",
+      "read": true,
+      "createdAt": "2026-06-04T08:40:03.143Z"
+    },
+    {
+      "id": 4,
+      "doctor_id": 2,
+      "patient_id": 2,
+      "sender": "patient",
+      "text": "ana b7ala jayida",
+      "read": true,
+      "createdAt": "2026-06-04T08:40:18.109Z"
+    },
+    {
+      "id": 5,
+      "doctor_id": 2,
+      "patient_id": 6,
+      "sender": "patient",
+      "text": "ljguonnjivèoum575gyjj79883cfibhj",
+      "read": true,
+      "createdAt": "2026-06-04T17:58:07.845Z"
+    },
+    {
+      "id": 6,
+      "doctor_id": 1,
+      "patient_id": 1,
+      "sender": "doctor",
+      "text": "test msg",
+      "type": "text",
+      "attachment": null,
+      "read": true,
+      "createdAt": "2026-06-06T15:08:59.356Z"
+    },
+    {
+      "id": 7,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "",
+      "type": "voice",
+      "attachment": {
+        "url": "/uploads/chat/1780758816525-voice-1780758816516.webm",
+        "name": "voice-1780758816516.webm",
+        "size": 1150,
+        "mime": "audio/webm"
+      },
+      "read": true,
+      "createdAt": "2026-06-06T15:13:36.533Z"
+    },
+    {
+      "id": 8,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "",
+      "type": "voice",
+      "attachment": {
+        "url": "/uploads/chat/1780758865856-voice-1780758865841.webm",
+        "name": "voice-1780758865841.webm",
+        "size": 2592,
+        "mime": "audio/webm"
+      },
+      "read": true,
+      "createdAt": "2026-06-06T15:14:25.866Z"
+    },
+    {
+      "id": 9,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "",
+      "type": "image",
+      "attachment": {
+        "url": "/uploads/chat/1780759317804-14562_202605311409.jpeg",
+        "name": "14562_202605311409.jpeg",
+        "size": 422177,
+        "mime": "image/jpeg"
+      },
+      "read": true,
+      "createdAt": "2026-06-06T15:21:57.851Z"
+    },
+    {
+      "id": 10,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "",
+      "type": "voice",
+      "attachment": {
+        "url": "/uploads/chat/1780759332504-voice-1780759332495.webm",
+        "name": "voice-1780759332495.webm",
+        "size": 1654,
+        "mime": "audio/webm;codecs=opus"
+      },
+      "read": true,
+      "createdAt": "2026-06-06T15:22:12.517Z"
+    },
+    {
+      "id": 11,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "szvgsv",
+      "type": "text",
+      "attachment": null,
+      "read": true,
+      "createdAt": "2026-06-06T16:05:27.953Z"
+    },
+    {
+      "id": 12,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "patient",
+      "text": "انا في حالةة جيدة هذه الايام",
+      "type": "text",
+      "attachment": null,
+      "read": true,
+      "createdAt": "2026-06-06T16:06:37.445Z"
+    },
+    {
+      "id": 13,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "بثتؤىرنر",
+      "type": "text",
+      "attachment": null,
+      "read": true,
+      "createdAt": "2026-06-17T11:39:16.673Z"
+    },
+    {
+      "id": 14,
+      "doctor_id": 11,
+      "patient_id": 2,
+      "sender": "doctor",
+      "text": "",
+      "type": "image",
+      "attachment": {
+        "url": "/uploads/chat/1781699635303-screen.png",
+        "name": "screen.png",
+        "size": 687020,
+        "mime": "image/png"
+      },
+      "read": true,
+      "createdAt": "2026-06-17T12:33:55.479Z"
+    }
+  ],
+  "patientCanReply": {
+    "2_6": true,
+    "11_2": false
+  },
+  "content": {
+    "privacy": "test privacy",
+    "terms": ""
+  },
+  "sessions": [
+    {
+      "token": "f8601604-24b5-4492-a3cc-37791d712533",
+      "userType": "patient",
+      "userId": 3,
+      "expiresAt": "2026-07-06T17:42:30.799Z",
+      "createdAt": "2026-06-06T17:42:30.799Z"
+    },
+    {
+      "token": "65e75cd5-b54d-468e-9ce5-4196837506e2",
+      "userType": "clinic",
+      "userId": 1,
+      "expiresAt": "2026-07-18T10:42:21.700Z",
+      "createdAt": "2026-06-18T10:42:21.700Z"
+    },
+    {
+      "token": "6f2363a7-2acc-455f-8958-ab7db8234b0e",
+      "userType": "clinic",
+      "userId": 3,
+      "expiresAt": "2026-07-18T11:40:15.119Z",
+      "createdAt": "2026-06-18T11:40:15.119Z"
+    },
+    {
+      "token": "265d199f-d088-42f0-8a10-c91a19d39606",
+      "userType": "clinic",
+      "userId": 4,
+      "expiresAt": "2026-07-18T12:26:54.344Z",
+      "createdAt": "2026-06-18T12:26:54.344Z"
+    },
+    {
+      "token": "ec2e3154-1085-4be2-8dca-2763c12af3cc",
+      "userType": "admin",
+      "userId": 1,
+      "expiresAt": "2026-07-18T16:30:42.641Z",
+      "createdAt": "2026-06-18T16:30:42.641Z"
+    }
+  ],
+  "clinics": [
+    {
+      "id": 1,
+      "name": "عيادة تجريبية",
+      "location": "الجزائر",
+      "phone": "0550",
+      "email": "c669005008@t.com",
+      "password": "pass123",
+      "status": "active",
+      "createdAt": "2026-06-18T10:42:21.699Z"
+    },
+    {
+      "id": 2,
+      "name": "المجد",
+      "location": "6بسكرة العالية",
+      "phone": "5623145562",
+      "email": "houhoumouiz36@gmail.com",
+      "password": "22222222",
+      "status": "active",
+      "createdAt": "2026-06-18T10:44:28.763Z"
+    },
+    {
+      "id": 3,
+      "name": "ع",
+      "location": "ا",
+      "phone": "0",
+      "email": "c70767377@t.com",
+      "password": "p",
+      "status": "active",
+      "createdAt": "2026-06-18T11:40:15.115Z"
+    },
+    {
+      "id": 4,
+      "name": "ع",
+      "location": "ا",
+      "phone": "0",
+      "email": "c674096059@t.com",
+      "password": "p",
+      "status": "active",
+      "createdAt": "2026-06-18T12:26:54.340Z"
+    }
+  ]
+}
